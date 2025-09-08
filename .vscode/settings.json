@@ -1,0 +1,10 @@
+{
+    "al.browser": "Chrome",
+    "al.assemblyProbingPaths": [
+        "./.netpackages",
+        "C:\\Program Files\\Microsoft Dynamics 365 Business Central\\170\\Service\\Add-ins",
+        "C:\\Windows\\assembly"
+    ],
+    "al.showHomeAtStartup": "WhenUpdated",
+    "git.ignoreLimitWarning": true
+}

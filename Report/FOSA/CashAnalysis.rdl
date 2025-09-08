@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompPicture">
+          <DataField>CompPicture</DataField>
+        </Field>
+        <Field Name="CompName">
+          <DataField>CompName</DataField>
+        </Field>
+        <Field Name="AmountIn_1">
+          <DataField>AmountIn_1</DataField>
+        </Field>
+        <Field Name="AmountIn_1Format">
+          <DataField>AmountIn_1Format</DataField>
+        </Field>
+        <Field Name="AmountIn_2">
+          <DataField>AmountIn_2</DataField>
+        </Field>
+        <Field Name="AmountIn_2Format">
+          <DataField>AmountIn_2Format</DataField>
+        </Field>
+        <Field Name="AmountIn_3">
+          <DataField>AmountIn_3</DataField>
+        </Field>
+        <Field Name="AmountIn_3Format">
+          <DataField>AmountIn_3Format</DataField>
+        </Field>
+        <Field Name="AmountIn_4">
+          <DataField>AmountIn_4</DataField>
+        </Field>
+        <Field Name="AmountIn_4Format">
+          <DataField>AmountIn_4Format</DataField>
+        </Field>
+        <Field Name="AmountIn_5">
+          <DataField>AmountIn_5</DataField>
+        </Field>
+        <Field Name="AmountIn_5Format">
+          <DataField>AmountIn_5Format</DataField>
+        </Field>
+        <Field Name="AmountIn_6">
+          <DataField>AmountIn_6</DataField>
+        </Field>
+        <Field Name="AmountIn_6Format">
+          <DataField>AmountIn_6Format</DataField>
+        </Field>
+        <Field Name="AmountIn_7">
+          <DataField>AmountIn_7</DataField>
+        </Field>
+        <Field Name="AmountIn_7Format">
+          <DataField>AmountIn_7Format</DataField>
+        </Field>
+        <Field Name="AmountIn_8">
+          <DataField>AmountIn_8</DataField>
+        </Field>
+        <Field Name="AmountIn_8Format">
+          <DataField>AmountIn_8Format</DataField>
+        </Field>
+        <Field Name="AmountIn_9">
+          <DataField>AmountIn_9</DataField>
+        </Field>
+        <Field Name="AmountIn_9Format">
+          <DataField>AmountIn_9Format</DataField>
+        </Field>
+        <Field Name="AmountIn_10">
+          <DataField>AmountIn_10</DataField>
+        </Field>
+        <Field Name="AmountIn_10Format">
+          <DataField>AmountIn_10Format</DataField>
+        </Field>
+        <Field Name="AmountIn_11">
+          <DataField>AmountIn_11</DataField>
+        </Field>
+        <Field Name="AmountIn_11Format">
+          <DataField>AmountIn_11Format</DataField>
+        </Field>
+        <Field Name="AmountIn_12">
+          <DataField>AmountIn_12</DataField>
+        </Field>
+        <Field Name="AmountIn_12Format">
+          <DataField>AmountIn_12Format</DataField>
+        </Field>
+        <Field Name="AmountIn_13">
+          <DataField>AmountIn_13</DataField>
+        </Field>
+        <Field Name="AmountIn_13Format">
+          <DataField>AmountIn_13Format</DataField>
+        </Field>
+        <Field Name="AmountIn_14">
+          <DataField>AmountIn_14</DataField>
+        </Field>
+        <Field Name="AmountIn_14Format">
+          <DataField>AmountIn_14Format</DataField>
+        </Field>
+        <Field Name="AmountOut_1">
+          <DataField>AmountOut_1</DataField>
+        </Field>
+        <Field Name="AmountOut_1Format">
+          <DataField>AmountOut_1Format</DataField>
+        </Field>
+        <Field Name="AmountOut_2">
+          <DataField>AmountOut_2</DataField>
+        </Field>
+        <Field Name="AmountOut_2Format">
+          <DataField>AmountOut_2Format</DataField>
+        </Field>
+        <Field Name="AmountOut_3">
+          <DataField>AmountOut_3</DataField>
+        </Field>
+        <Field Name="AmountOut_3Format">
+          <DataField>AmountOut_3Format</DataField>
+        </Field>
+        <Field Name="AmountOut_4">
+          <DataField>AmountOut_4</DataField>
+        </Field>
+        <Field Name="AmountOut_4Format">
+          <DataField>AmountOut_4Format</DataField>
+        </Field>
+        <Field Name="AmountOut_5">
+          <DataField>AmountOut_5</DataField>
+        </Field>
+        <Field Name="AmountOut_5Format">
+          <DataField>AmountOut_5Format</DataField>
+        </Field>
+        <Field Name="AmountOut_6">
+          <DataField>AmountOut_6</DataField>
+        </Field>
+        <Field Name="AmountOut_6Format">
+          <DataField>AmountOut_6Format</DataField>
+        </Field>
+        <Field Name="AmountOut_7">
+          <DataField>AmountOut_7</DataField>
+        </Field>
+        <Field Name="AmountOut_7Format">
+          <DataField>AmountOut_7Format</DataField>
+        </Field>
+        <Field Name="AmountOut_8">
+          <DataField>AmountOut_8</DataField>
+        </Field>
+        <Field Name="AmountOut_8Format">
+          <DataField>AmountOut_8Format</DataField>
+        </Field>
+        <Field Name="AmountOut_9">
+          <DataField>AmountOut_9</DataField>
+        </Field>
+        <Field Name="AmountOut_9Format">
+          <DataField>AmountOut_9Format</DataField>
+        </Field>
+        <Field Name="AmountOut_10">
+          <DataField>AmountOut_10</DataField>
+        </Field>
+        <Field Name="AmountOut_10Format">
+          <DataField>AmountOut_10Format</DataField>
+        </Field>
+        <Field Name="AmountOut_11">
+          <DataField>AmountOut_11</DataField>
+        </Field>
+        <Field Name="AmountOut_11Format">
+          <DataField>AmountOut_11Format</DataField>
+        </Field>
+        <Field Name="AmountOut_12">
+          <DataField>AmountOut_12</DataField>
+        </Field>
+        <Field Name="AmountOut_12Format">
+          <DataField>AmountOut_12Format</DataField>
+        </Field>
+        <Field Name="CalculationDate">
+          <DataField>CalculationDate</DataField>
+        </Field>
+        <Field Name="DayofWeek">
+          <DataField>DayofWeek</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
